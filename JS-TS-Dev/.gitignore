@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# secrets (Firebase keys)
+.env
+.env.*
+!.env.example
+
+# build output
+dist/
+*.tsbuildinfo
+
+# logs
+*.log
+
+# zip files
+*.zip
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
