@@ -1,15 +1,16 @@
 {
-  "name": "js-ts-assessment",
+  "name": "uday-binaire-sysmon",
   "version": "1.0.0",
-  "description": "Use this template for making the assessment for Freznel AI.",
+  "description": "Terminal system monitor with Firebase sign in",
   "license": "ISC",
-  "author": "",
+  "author": "Uday Bhardwaj",
   "type": "module",
-  "main": "src/index.tsx",
   "scripts": {
     "start": "tsx src/index.tsx",
     "typecheck": "tsc --noEmit",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node build.mjs",
+    "prepublishOnly": "npm run typecheck && npm run build"
   },
   "dependencies": {
     "@inkjs/ui": "^2.0.0",
@@ -29,6 +30,16 @@
     "@types/react": "^18.3.18",
     "frzdynamo": "^1.0.18",
     "tsx": "^4.19.2",
-    "typescript": "^5.7.2"
+    "typescript": "^5.7.2",
+    "esbuild": "^0.25.0"
+  },
+  "bin": {
+    "uday-binaire-sysmon": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
   }
 }
